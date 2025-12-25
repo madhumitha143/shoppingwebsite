@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Multi-Shop - Home</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="page-home">
+
+  
+   <button id="show-cart-btn">Show Cart</button>
+
+  
+  <header class="site-header">
+    <h1 class="blink-text">Maddiz shop</h1>
+  
+    <nav class="main-nav">
+  <a href="index.html">Home</a>
+  <a href="fruits.html">Fruits</a>
+  <a href="vegetables.html">Vegetables</a>
+  <a href="clothes.html">Clothes</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+  </header>
+
+  
+  <main class="container">
+    <section class="home-grid">
+
+      <!-- Fruits -->
+      <a class="card" href="fruits.html">
+        <div class="card-img">
+          <img src="fruits/fruitsgroup.jpg" alt="Fruits">
+        </div>
+        <h3>Fruits Shop</h3>
+        <p>Click to view</p>
+      </a>
+
+      <!-- vegetables -->
+      <a class="card" href="vegetables.html">
+        <div class="card-img">
+          <img src="vegetables/vegetablesgroup.jpg" alt="Vegetables">
+        </div>
+        <h3>Vegetables Shop</h3>
+        <p> Click to view</p>
+      </a>
+
+      <!-- clothes -->
+      <a class="card" href="clothes.html">
+        <div class="card-img">
+          <img src="clothes/clothesimage.jpg" alt="Clothes">
+        </div>
+        <h3>Clothes Shop</h3>
+        <p>Click to view</p>
+      </a>
+
+    </section>
+  </main>
+
+  
+  <aside id="cart" class="cart">
+    <button id="close-cart">Close</button>
+
+    <h2>Your Cart</h2>
+    <div id="cart-items">Your cart is empty.</div>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <button id="checkout-btn" class="btn btn-checkout">Checkout</button>
+
+    <a id="clear-cart" href="#" class="btn btn-clear">Clear Cart</a>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
